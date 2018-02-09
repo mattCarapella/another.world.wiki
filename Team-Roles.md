@@ -1,4 +1,4 @@
-*Team Roles:*
+# *Team Roles:*
 
 Xuanyu Dong -- Software Enginner (Front End)
 
@@ -22,7 +22,7 @@ Meng Chun Hsieh -- UI
 
 * Detail: User UI, EventHandle, UI function, Menu. 
 
-*Reviewer:*
+# *Reviewer:*
 
 Xuanyu Dong ↔ Meng Chun Hsieh, Ira Chan
 
