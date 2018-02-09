@@ -77,7 +77,7 @@ Another World is currently being developed for the Oculus Rift, with plans on ex
 
 ## Add-on Features
 
-### * Full motion tracked movement
+### *Full motion tracked movement
 
 ### *Payment system
 
