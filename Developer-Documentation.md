@@ -11,17 +11,17 @@
 
 **planet.cs:** script for planets within the universe scene. Changes the color of the planet while it is being moused over, and has functions to return the data about the planet (owner, ID, description)
 
-**Player.cs:**
+**Player.cs:** instantiates the player
 
-**PlayerCam.cs:**
+**PlayerCam.cs:** makes the camera follow the player
 
-**PlayerController.cs:**
+**PlayerController.cs:** controls the player
 
 **Registration.cs:** Checks each field and make sures that the requirements are met. Once all the fields met their requirements, data is then send to the server and stored in the database. This script is linked to Register.php.
 
-**SaveAndExit.cs:**
+**SaveAndExit.cs:** saves and exits the game
 
-**gameController.cs:**
+**gameController.cs:** script that brings up the pause menu and the inventory menu with key presses
 
 **object_property.cs:**
 
