@@ -1,6 +1,4 @@
-============================================================
-  Scripts
-============================================================
+# Scripts
 
 
 CreateAssetBundles.cs -> Adds a menu item to Unity that assists in creating asset bundles. Asset bundles are collections of game assets, which are stored in the database and accessed as needed to load individual or collections of game objects.
@@ -31,10 +29,8 @@ tempItemPlacement.cs -> temporary item placement script, currently hardcoded to 
 
 itemSelect.cs -> item selection script planned to be used later on, takes item from asset bundle and instantiates it
 
-============================================================
-  Backend
-============================================================
-Server and Database:
+# Backend
+## Server and Database:
 
 inc/Credentials.inc: Contains all the database login information and the secret key and initial vector for encryption and decryption methods. This file is not shared and will not be shared in GitHub. 
 
@@ -44,7 +40,7 @@ Register.php: Gets the information from Registration.cs, checks and verifies the
 
 GetUniverseInfo.php: Returns all the worlds and its information in the universe.
 
-Network:
+## Network:
 
 PhotonNetworkManager.cs - This is the main networking script. It connects to a Photon server, joins a room, and instantiates a player object on the screen.
 
