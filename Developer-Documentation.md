@@ -23,7 +23,7 @@
 
 **gameController.cs:** script that brings up the pause menu and the inventory menu with key presses
 
-**object_property.cs:**
+**object_property.cs:** script that defines property of an object
 
 **tempItemPlacement.cs:** temporary item placement script, currently hardcoded to place certain objects at the player’s current position.
 
