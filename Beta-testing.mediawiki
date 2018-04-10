@@ -1,6 +1,6 @@
-<b>1)</b> As a user, I can use the "F" key on the keyboard while looking at a placed object while close to said object to see the details of the object. 
+<b>1)</b> As a user, I can use the "F" key on the keyboard while having a placed object in the middle of the screen, highlighting the object, while I am close to said object to see the details of that object, in the form of a popup on my screen, showing details about the object, such as the name of the object, the description and the price. 
 
-<b>2)</b> As a user, I can press the "spacebar" key on the keyboard to create an object, as well as use Q and E in order to rotate said item clockwise or counterclockwise respectively. After orienting the object into the desired orientation, you can click the "confirm" button on the screen in order to place said object. 
+<b>2)</b> As a user, I can press the "spacebar" key on the keyboard to create an object, as well as use "Q" and "E" in order to rotate said item clockwise or counterclockwise respectively. After orienting the object into the desired orientation, you can click the "confirm" button on the screen in order to place said object. 
 
 <b>3)</b> As a user, I can create an account in order to properly use this application by first starting the application, then click the button labeled "Register", leading you to the registration page. Afterwards, I fill in the username with all lowercase alphanumeric characters that I wish to use, as well as my email, and a password that's at least 8 characters, typing in the confirm password text field my password once again, matching the first password. Afterwards, I click the button labeled "Register" and a pop-up will appear on my screen telling me whether my registration was a success or a failure. If it's a failure, I will receive a popup that tells me which field currently has an error, and I can fix said field.
 
@@ -10,7 +10,7 @@
 
 <ul><b>Expected Outcome:</b> After following the testing procedure the page should now show whether or not your registration was a success or failure via a popup on the screen. If the popup says that the registration was a failure, it should tell you which of the fields requires fixing, and allow the editing of fields in order to properly register. Verify that you receive a popup indicating whether or not your registration was a success.</ul>
 
-<b>4)</b> As a user, I can create my own world in the universe with my own sky, ground and how fast the daylight and night should be, and explore.
+<b>4)</b> As a user, I can create my own world with a customized terrain look, sky, as well as the speed of the day and night by opening up the menu by pressing "Escape" on the keyboard, and then clicking the "Create World" button, filling out the name of the world that I wish to make, as well as any additional details, and then filling out the subsequent forms involving my choice of how I wish the sky, terrain, and speed of the sun in the sky. After I have made my choices regarding those aspects that I wish to have in my world, I can press the "Done" button that appears after clicking the "Submit" button and am placed within the world.
 <ul><b>Target:</b>
 The target is to test the process of a world in the application of Another.World</ul>
 
@@ -22,4 +22,4 @@ When I click the button labeled "Next", I am led to the screen in which I can se
 On the next screen, there is a slider for the time speed that I want my world to have. In other words, I can change how fast the sun goes around the world. If I use my mouse in order to drag the circle on the slider to the right, it will make the sun move faster. Inversely, if I use my mouse to drag the circle to the left, it will slow down the speed at which the sun moves in the sky. After I have chosen the appropriate speed for the sun of my world, I can click the button labeled "Submit", which makes a button labeled "Done" appear. After I click on the "Done" button with my mouse, I am placed within the created world.</ul>
 
 <ul><b>Expected Outcome:</b>
-After following the testing procedure the application should now show the model that you have chosen, placed upon the world that you have created, with the sky, the ground, and the sun moving at the speed  that you had previously chosen. Verify that all of the above are as you had set them during the set up that you had done previously.</ul>
+After following the testing procedure the application should now show the world that you have created, with the sky, the ground, and the sun moving at the speed  that you had previously chosen. Verify that all of the above are as you had set them during the set up that you had done previously.</ul>
